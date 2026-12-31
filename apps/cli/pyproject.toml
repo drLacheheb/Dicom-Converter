@@ -1,0 +1,21 @@
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "dicom-converter-cli"
+version = "0.1.0"
+description = "Command-line app for converting DICOM files to images and PDF."
+requires-python = "==3.12.*"
+dependencies = [
+    "dicom-converter-core",
+]
+
+[project.scripts]
+dicom-converter = "dicom_converter_cli.main:main"
+
+[tool.uv.sources]
+dicom-converter-core = { workspace = true }
+
+[tool.uv.build-backend]
+module-name = "dicom_converter_cli"

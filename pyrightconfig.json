@@ -1,0 +1,29 @@
+{
+  "include": [
+    "packages",
+    "apps",
+    "tests"
+  ],
+  "exclude": [
+    "**/.venv",
+    ".venv",
+    ".ruff_cache",
+    ".pytest_cache",
+    "**/__pycache__",
+    "input_dicom",
+    "output_jpeg",
+    "output_pdf"
+  ],
+  "pythonVersion": "3.12",
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": [
+    "packages/core/src",
+    "apps/cli/src",
+    "tests"
+  ],
+  "reportUnusedImport": "error",
+  "reportUnusedVariable": "error",
+  "reportUnusedFunction": "warning",
+  "reportUnusedClass": "warning"
+}

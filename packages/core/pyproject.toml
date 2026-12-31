@@ -1,0 +1,21 @@
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "dicom-converter-core"
+version = "0.1.0"
+description = "Core SOLID library for discovering, converting, and exporting DICOM files."
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+    "pydicom>=3.0.2",
+    "pylibjpeg>=2.1.0",
+    "pylibjpeg-libjpeg>=2.5.0",
+    "pylibjpeg-openjpeg>=2.6.0",
+    "reportlab>=5.2.0",
+]
+
+[tool.uv.build-backend]
+module-name = "dicom_converter"

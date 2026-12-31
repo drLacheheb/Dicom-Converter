@@ -1,0 +1,8 @@
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+input_dicom/
+output_jpeg/
+output_pdf/
